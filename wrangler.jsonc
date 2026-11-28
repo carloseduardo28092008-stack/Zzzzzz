@@ -1,6 +1,6 @@
 {
   "name": "guest-api-test",
-  "main": "worker.mjs",
+  "main": "worker.js",
   "compatibility_date": "2026-11-28",
   "workers_dev": true
 }
